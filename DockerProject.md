@@ -91,13 +91,11 @@ I went to my browser (Google) and went to the following hyperlink:
 http://localhost:8000/
 ```
 
-I then filled out the following information into the provided fields on the website:
-
-![login](login.png)
+I then filled out the required information into the provided fields on the website to create my account
 
 After creating the account, it brings me to the dashboard of wordpress.
 
-Lastly, I navigate to Users section. There I can see my created user (EthanStubblefield) with administrator privileges. Below is an image proving my admin status. 
+Lastly, I navigate to Users section. There I can see my created user (EthanStubblefield) with administrator privileges. Below is an image showing my admin status. 
 
 ![admin](adminproof.png)
 
